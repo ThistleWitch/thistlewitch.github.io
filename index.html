@@ -1,34 +1,133 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emelie Decker | Customer Experience & Client Relations Specialist</title> 
-<style>
-body { margin: 0; }
-iframe { width: 100%; height: 100vh; border: 0; }
 
-@media screen and (max-width: 768px) {
-iframe {
-width: 100%;
-height: 100dvh;
-min-height: 100vh;
-display: block;
+<style>
+body {
+    margin: 0;
 }
+
+/* Page layout */
+.page-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* Do not change the Navigation Bar Code, Should flow through each page if done this way, Brighid */
+#navBar {
+    flex: 0 0 150px;
+    background-color: #003B6F;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #003B6F;
+    color: #EDF4F5;
+}
+
+li a {
+    display: block;
+    color: #9966CC;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+li a:hover {
+    background-color: black;
+    color: #9966CC;
+}
+
+/* PDF viewer */
+.pdf-container {
+    flex: 1;
+    min-width: 0;
+}
+
+iframe {
+    width: 100%;
+    height: 100vh;
+    border: 0;
+    display: block;
+}
+
+/* Mobile layout - navigation stays vertical */
+@media screen and (max-width: 768px) {
+    .page-container {
+        flex-direction: row;
+    }
+
+    #navBar {
+        flex: 0 0 110px;
+    }
+
+    #navBar ul {
+        display: block;
+    }
+
+    .pdf-container {
+        flex: 1;
+        min-width: 0;
+    }
+
+    iframe {
+        width: 100%;
+        height: 100dvh;
+        min-height: 100vh;
+        display: block;
+    }
+}
+
+/* Center footer information */
+footer {
+    text-align: center;
 }
 </style>
 </head>
-<body>
-  <header>2027 Resume</header>
-  <main>
-<iframe src="GitHub_Resume.pdf"></iframe>
-</main>
-  <footer>Last Update December 20, 2026</footer>
-</body>
-</html>
+
 <body>
 
-<iframe src="GitHub_Resume.pdf"></iframe>
+<header>
+    <h1 style="Color: #EDF4F5;text-align:center;">
+        Emelie Decker 2027 Resume
+    </h1>
+</header>
+
+<div class="page-container">
+
+    <div id="navBar">
+        <ul>
+            <li><a href="default.asp">HOME</a></li>
+            <li><a href="AboutEmelie.asp">ABOUT EMELIE</a></li>
+            <li><a href="Resume.asp">RESUME</a></li>
+            <li><a href="Goals.asp">GOALS</a></li>
+            <li><a href="Blog.asp">BLOG</a></li>
+        </ul>
+    </div>
+
+    <div class="pdf-container">
+        <iframe src="GitHub_Resume.pdf#zoom=100"
+                title="Emelie Decker Resume">
+        </iframe>
+    </div>
+
+</div>
+
+<footer>
+    Build in Progress: Last Update December 23, 2026
+</footer>
+
+<link rel="stylesheet" href="Style_Resume_Page.css"> 
 
 </body>
 </html>
